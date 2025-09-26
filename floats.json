@@ -1,0 +1,45 @@
+{
+    "floats": [
+      {
+        "float_id": "2901623",
+        "location": {
+          "latitude": 12.45,
+          "longitude": 72.30
+        },
+        "last_observation": "2025-01-15",
+        "profiles": [
+          {
+            "date": "2025-01-15",
+            "measurements": [
+              { "depth_m": 0, "temperature_c": 28.1, "salinity_psu": 35.2 },
+              { "depth_m": 50, "temperature_c": 26.7, "salinity_psu": 35.4 },
+              { "depth_m": 100, "temperature_c": 24.8, "salinity_psu": 35.6 },
+              { "depth_m": 200, "temperature_c": 20.5, "salinity_psu": 35.7 },
+              { "depth_m": 500, "temperature_c": 10.3, "salinity_psu": 35.8 }
+            ]
+          }
+        ]
+      },
+      {
+        "float_id": "2901677",
+        "location": {
+          "latitude": 15.60,
+          "longitude": 65.20
+        },
+        "last_observation": "2025-01-14",
+        "profiles": [
+          {
+            "date": "2025-01-14",
+            "measurements": [
+              { "depth_m": 0, "temperature_c": 27.8, "salinity_psu": 34.9 },
+              { "depth_m": 50, "temperature_c": 26.0, "salinity_psu": 35.2 },
+              { "depth_m": 100, "temperature_c": 23.9, "salinity_psu": 35.5 },
+              { "depth_m": 200, "temperature_c": 19.8, "salinity_psu": 35.6 },
+              { "depth_m": 500, "temperature_c": 9.5, "salinity_psu": 35.9 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  

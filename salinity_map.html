@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_87a103e462e16f3b2be383b4df80ac9e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; 
+                top: 10px; right: 10px; width: 150px; height: 90px; 
+                background-color: white; border:2px solid grey; z-index:9999; 
+                font-size:14px; padding: 10px">
+    <p><b>Salinity (PSU)</b></p>
+    <p><i class="fa fa-circle" style="color:blue"></i> < 35.0</p>
+    <p><i class="fa fa-circle" style="color:orange"></i> 35.0 - 35.5</p>
+    <p><i class="fa fa-circle" style="color:red"></i> > 35.5</p>
+    </div>
+    
+    
+            <div class="folium-map" id="map_87a103e462e16f3b2be383b4df80ac9e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_87a103e462e16f3b2be383b4df80ac9e = L.map(
+                "map_87a103e462e16f3b2be383b4df80ac9e",
+                {
+                    center: [14.024999999999999, 68.75],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6cdd43e9ecef6265cb107be1efecd884 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6cdd43e9ecef6265cb107be1efecd884.addTo(map_87a103e462e16f3b2be383b4df80ac9e);
+        
+    
+            var circle_marker_aec5648fae87c3f4080e0ccce47982b9 = L.circleMarker(
+                [12.45, 72.3],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.0, "stroke": true, "weight": 1}
+            ).addTo(map_87a103e462e16f3b2be383b4df80ac9e);
+        
+    
+        var popup_7e91c76d567662fdeb2ef4faf7e42194 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12889641ce4f1bbfbe45799a3a57feab = $(`<div id="html_12889641ce4f1bbfbe45799a3a57feab" style="width: 100.0%; height: 100.0%;">             <b>Float 2901623</b><br>             Salinity: 35.2 PSU<br>             Temperature: 28.1°C             </div>`)[0];
+                popup_7e91c76d567662fdeb2ef4faf7e42194.setContent(html_12889641ce4f1bbfbe45799a3a57feab);
+            
+        
+
+        circle_marker_aec5648fae87c3f4080e0ccce47982b9.bindPopup(popup_7e91c76d567662fdeb2ef4faf7e42194)
+        ;
+
+        
+    
+    
+            var circle_marker_ab3288e7ccf9867659d0f3191a89f63c = L.circleMarker(
+                [15.6, 65.2],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.0, "stroke": true, "weight": 1}
+            ).addTo(map_87a103e462e16f3b2be383b4df80ac9e);
+        
+    
+        var popup_38f9d4518499c709cbd4e5253d597181 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6690fc158dff994435c99a83c6f64f97 = $(`<div id="html_6690fc158dff994435c99a83c6f64f97" style="width: 100.0%; height: 100.0%;">             <b>Float 2901677</b><br>             Salinity: 34.9 PSU<br>             Temperature: 27.8°C             </div>`)[0];
+                popup_38f9d4518499c709cbd4e5253d597181.setContent(html_6690fc158dff994435c99a83c6f64f97);
+            
+        
+
+        circle_marker_ab3288e7ccf9867659d0f3191a89f63c.bindPopup(popup_38f9d4518499c709cbd4e5253d597181)
+        ;
+
+        
+    
+</script>
+</html>

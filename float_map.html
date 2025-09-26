@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_19275b2fbc63109b079b7fef083154a7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_19275b2fbc63109b079b7fef083154a7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_19275b2fbc63109b079b7fef083154a7 = L.map(
+                "map_19275b2fbc63109b079b7fef083154a7",
+                {
+                    center: [14.024999999999999, 68.75],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8ed5876a2bcc9d5526efdbab4795ff52 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8ed5876a2bcc9d5526efdbab4795ff52.addTo(map_19275b2fbc63109b079b7fef083154a7);
+        
+    
+            var tile_layer_a698572345867aad26893f39f01dcfe5 = L.tileLayer(
+                "https://stamen-tiles-{s}.a.ssl.fastly.net/terrain/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Map tiles by Stamen Design, under CC BY 3.0. Data by OpenStreetMap, under ODbL.",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a698572345867aad26893f39f01dcfe5.addTo(map_19275b2fbc63109b079b7fef083154a7);
+        
+    
+            var tile_layer_b7d9be50d308fa582121fab9290375d0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b7d9be50d308fa582121fab9290375d0.addTo(map_19275b2fbc63109b079b7fef083154a7);
+        
+    
+            var marker_a2228d05e449e92f5bb86a6660b77f1f = L.marker(
+                [12.45, 72.3],
+                {
+}
+            ).addTo(map_19275b2fbc63109b079b7fef083154a7);
+        
+    
+            var icon_48c0fb51ca86f8b720596a8d5445ae7e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_10ae00291f1a4f2a329e6e1e505379e8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4b6203b78f9a0e47a53ef1c7c329c354 = $(`<div id="html_4b6203b78f9a0e47a53ef1c7c329c354" style="width: 100.0%; height: 100.0%;">         <div style="width: 200px;">             <h4>Float 2901623</h4>             <p><b>Location:</b> 12.45°N, 72.30°E</p>             <p><b>Surface Temperature:</b> 28.1°C</p>             <p><b>Surface Salinity:</b> 35.2 PSU</p>             <p><b>Profiles:</b> 5 measurements</p>         </div>         </div>`)[0];
+                popup_10ae00291f1a4f2a329e6e1e505379e8.setContent(html_4b6203b78f9a0e47a53ef1c7c329c354);
+            
+        
+
+        marker_a2228d05e449e92f5bb86a6660b77f1f.bindPopup(popup_10ae00291f1a4f2a329e6e1e505379e8)
+        ;
+
+        
+    
+    
+            marker_a2228d05e449e92f5bb86a6660b77f1f.bindTooltip(
+                `<div>
+                     Float 2901623 - 28.1°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a2228d05e449e92f5bb86a6660b77f1f.setIcon(icon_48c0fb51ca86f8b720596a8d5445ae7e);
+            
+    
+            var marker_fcd8e2d6887374daeba12939f7ebba32 = L.marker(
+                [15.6, 65.2],
+                {
+}
+            ).addTo(map_19275b2fbc63109b079b7fef083154a7);
+        
+    
+            var icon_3fef2e6368c871f8019ccc69f1668440 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bfb1abd5f530064ed579c605dfdead92 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b04d349e769375d0ae32e060a9586ae3 = $(`<div id="html_b04d349e769375d0ae32e060a9586ae3" style="width: 100.0%; height: 100.0%;">         <div style="width: 200px;">             <h4>Float 2901677</h4>             <p><b>Location:</b> 15.60°N, 65.20°E</p>             <p><b>Surface Temperature:</b> 27.8°C</p>             <p><b>Surface Salinity:</b> 34.9 PSU</p>             <p><b>Profiles:</b> 5 measurements</p>         </div>         </div>`)[0];
+                popup_bfb1abd5f530064ed579c605dfdead92.setContent(html_b04d349e769375d0ae32e060a9586ae3);
+            
+        
+
+        marker_fcd8e2d6887374daeba12939f7ebba32.bindPopup(popup_bfb1abd5f530064ed579c605dfdead92)
+        ;
+
+        
+    
+    
+            marker_fcd8e2d6887374daeba12939f7ebba32.bindTooltip(
+                `<div>
+                     Float 2901677 - 27.8°C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fcd8e2d6887374daeba12939f7ebba32.setIcon(icon_3fef2e6368c871f8019ccc69f1668440);
+            
+    
+            var layer_control_54c9abbf3f175bdff0b44beec83d334c_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_8ed5876a2bcc9d5526efdbab4795ff52,
+                    "Stamen Terrain" : tile_layer_a698572345867aad26893f39f01dcfe5,
+                    "CartoDB Positron" : tile_layer_b7d9be50d308fa582121fab9290375d0,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_54c9abbf3f175bdff0b44beec83d334c = L.control.layers(
+                layer_control_54c9abbf3f175bdff0b44beec83d334c_layers.base_layers,
+                layer_control_54c9abbf3f175bdff0b44beec83d334c_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_19275b2fbc63109b079b7fef083154a7);
+
+        
+</script>
+</html>
